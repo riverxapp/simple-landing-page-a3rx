@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-12-28",
+    "macrostructure": "Marquee Hero",
+    "theme": "Newsprint",
+    "axes": { "paper-band": "light", "display-style": "roman-serif", "accent-hue": "warm" },
+    "enrichment": "none",
+    "nav": "N6 masthead",
+    "footer": "Ft1 mast-headed",
+    "brief": "Simple landing page · inferred: Penny Post weekly newsletter"
+  }
+]
